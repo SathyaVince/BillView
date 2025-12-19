@@ -1,0 +1,56 @@
+.modalBox {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height:300px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  
+}
+
+.modalBody {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+.favourite-row {
+  background-color: #fff7e6 !important; /* light gold */
+}
+
+.dataGrid{
+  height: 600px; 
+}
+
+.bill-grid-wrapper {
+  height: 600px;
+}
+
+.modelbox{
+  height: 150 px;
+}
+
+.alert {
+  padding: 20px;
+  background-color: #f44336;
+  color: white;
+}
+
+.closebtn {
+  margin-left: 15px;
+  color: white;
+  font-weight: bold;
+  float: right;
+  font-size: 22px;
+  line-height: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.closebtn:hover {
+  color: black;
+}
